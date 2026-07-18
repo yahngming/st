@@ -5,3 +5,4 @@
 - boxdraw
 - fullscreen
 - scrollback
+- xresources
